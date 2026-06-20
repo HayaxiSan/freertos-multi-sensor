@@ -1,0 +1,27 @@
+# Build outputs
+DebugConfig/
+Listings/
+Objects/
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.hex
+*.bin
+*.elf
+*.axf
+
+# IDE
+*.uvguix.*
+*.uvprojx
+*.uvoptx
+*.scvd
+JLinkSettings.ini
+Debug/
+
+# Backups
+*.bak
+*.bak2
+*.bak3
+*.dep
