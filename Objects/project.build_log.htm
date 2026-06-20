@@ -1,0 +1,190 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.40.0.0
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 2963231053@qq.com, 1, LIC=YA39H-W1K1Z-PCVJ8-3GH9W-3XTR6-ZCUQR
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.40.0.3
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.40.0.3
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.3.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\29632\Desktop\FreeRTOSlianxi\ÏîÄ¿¹¤³Ì\project.uvprojx
+Project File Date:  05/19/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Rebuild target 'Target 1'
+assembling startup_stm32f10x_md.s...
+compiling core_cm3.c...
+compiling system_stm32f10x.c...
+compiling stm32f10x_adc.c...
+compiling stm32f10x_bkp.c...
+compiling stm32f10x_iwdg.c...
+compiling stm32f10x_cec.c...
+compiling stm32f10x_flash.c...
+compiling stm32f10x_usart.c...
+compiling stm32f10x_dac.c...
+compiling stm32f10x_exti.c...
+compiling stm32f10x_gpio.c...
+compiling stm32f10x_pwr.c...
+compiling stm32f10x_rcc.c...
+compiling stm32f10x_dma.c...
+compiling stm32f10x_can.c...
+compiling stm32f10x_sdio.c...
+compiling stm32f10x_crc.c...
+compiling stm32f10x_fsmc.c...
+compiling misc.c...
+compiling stm32f10x_i2c.c...
+compiling stm32f10x_dbgmcu.c...
+compiling stm32f10x_wwdg.c...
+compiling stm32f10x_rtc.c...
+compiling Key.c...
+Hardware\Key.c(35): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\Key.c: 1 warning, 0 errors
+compiling LED.c...
+Hardware\LED.c(57): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\LED.c: 1 warning, 0 errors
+compiling OLED.c...
+compiling stm32f10x_spi.c...
+compiling stm32f10x_it.c...
+compiling stm32f10x_tim.c...
+compiling HC.c...
+Hardware\HC.c(81): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\HC.c: 1 warning, 0 errors
+compiling DHT22.c...
+Hardware\DHT22.c(172): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\DHT22.c: 1 warning, 0 errors
+compiling UA.c...
+Hardware\UA.c(131): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\UA.c: 1 warning, 0 errors
+compiling main.c...
+User\main.c(54): warning:  #223-D: function "W25Q64_Init" declared implicitly
+      W25Q64_Init();
+User\main.c(55): warning:  #223-D: function "DS3231_Init" declared implicitly
+      DS3231_Init();
+User\main.c: 2 warnings, 0 errors
+compiling DWT_DELAY.c...
+compiling MySPI.c...
+compiling freertos_demo.c...
+Hardware\W25Q64.h(13): warning:  #260-D: explicit type is missing ("int" assumed)
+  extern write_addr;
+User\freertos_demo.c(198): warning:  #223-D: function "DS3231_ReadTime" declared implicitly
+          DS3231_ReadTime(&year,&month,&day,&hour,&minute,&second);
+User\freertos_demo.c(403): warning:  #870-D: invalid multibyte character sequence
+                          printf("status       â†? æ‰“å°å½“å‰æ¸©æ¹¿åº¦ã€è·ç¦? \r\n");
+User\freertos_demo.c(403): warning:  #870-D: invalid multibyte character sequence
+                          printf("status       â†? æ‰“å°å½“å‰æ¸©æ¹¿åº¦ã€è·ç¦? \r\n");
+User\freertos_demo.c(404): warning:  #870-D: invalid multibyte character sequence
+                          printf("temp 38      â†? è®¾æ¸©åº¦æŠ¥è­¦é˜ˆå€? 38â„? \r\n");
+User\freertos_demo.c(404): warning:  #870-D: invalid multibyte character sequence
+                          printf("temp 38      â†? è®¾æ¸©åº¦æŠ¥è­¦é˜ˆå€? 38â„? \r\n");
+User\freertos_demo.c(404): warning:  #870-D: invalid multibyte character sequence
+                          printf("temp 38      â†? è®¾æ¸©åº¦æŠ¥è­¦é˜ˆå€? 38â„? \r\n");
+User\freertos_demo.c(405): warning:  #870-D: invalid multibyte character sequence
+                          printf("humid 85     â†? è®¾æ¹¿åº¦é˜ˆå€? 85% \r\n");
+User\freertos_demo.c(405): warning:  #870-D: invalid multibyte character sequence
+                          printf("humid 85     â†? è®¾æ¹¿åº¦é˜ˆå€? 85% \r\n");
+User\freertos_demo.c(406): warning:  #870-D: invalid multibyte character sequence
+                          printf("dist 30      â†? è®¾è·ç¦»é˜ˆå€? 30cm \r\n");
+User\freertos_demo.c(406): warning:  #870-D: invalid multibyte character sequence
+                          printf("dist 30      â†? è®¾è·ç¦»é˜ˆå€? 30cm \r\n");
+User\freertos_demo.c(407): warning:  #870-D: invalid multibyte character sequence
+                          printf("page 1/2/3   â†? å¼ºåˆ¶åˆ‡æ¢OLEDé¡µé¢ \r\n");
+User\freertos_demo.c(408): warning:  #870-D: invalid multibyte character sequence
+                          printf("info         â†? æ‰“å°ä»»åŠ¡æ ˆä½™é‡? \r\n");
+User\freertos_demo.c(408): warning:  #870-D: invalid multibyte character sequence
+                          printf("info         â†? æ‰“å°ä»»åŠ¡æ ˆä½™é‡? \r\n");
+User\freertos_demo.c(419): warning:  #870-D: invalid multibyte character sequence
+                          printf("æ¸©åº¦é˜ˆå€?=%d C\r\n", val);
+User\freertos_demo.c(424): warning:  #870-D: invalid multibyte character sequence
+                          printf("æ¹¿åº¦é˜ˆå€?=%d %%\r\n", val);
+User\freertos_demo.c(429): warning:  #870-D: invalid multibyte character sequence
+                          printf("è·ç¦»é˜ˆå€?=%d cm\r\n", val);
+User\freertos_demo.c: 17 warnings, 0 errors
+compiling croutine.c...
+compiling list.c...
+compiling event_groups.c...
+compiling W25Q64.c...
+Hardware\W25Q64.c(18): warning:  #223-D: function "W25Q64_SectorErase" declared implicitly
+      W25Q64_SectorErase(0);                                        //æ“¦é™¤æ‰‡åŒº0
+Hardware\W25Q64.c(19): warning:  #223-D: function "W25Q64_PageProgram" declared implicitly
+      W25Q64_PageProgram(0, buf, 4);                                //å†™å…¥4å­—èŠ‚åœ°å€
+Hardware\W25Q64.c(29): warning:  #223-D: function "W25Q64_ReadData" declared implicitly
+      W25Q64_ReadData(0, buf, 4);                                   //ä»æ‰‡åŒ?0è¯?4å­—èŠ‚
+Hardware\W25Q64.c(112): warning:  #159-D: declaration is incompatible with previous "W25Q64_PageProgram"  (declared at line 19)
+  void W25Q64_PageProgram(uint32_t Address, uint8_t *DataArray, uint16_t Count)
+Hardware\W25Q64.c(137): warning:  #159-D: declaration is incompatible with previous "W25Q64_SectorErase"  (declared at line 18)
+  void W25Q64_SectorErase(uint32_t Address)
+Hardware\W25Q64.c(158): warning:  #159-D: declaration is incompatible with previous "W25Q64_ReadData"  (declared at line 29)
+  void W25Q64_ReadData(uint32_t Address, uint8_t *DataArray, uint32_t Count)
+Hardware\W25Q64.c(232): warning:  #223-D: function "printf" declared implicitly
+          printf("#%d T:%d.%dC H:%d.%d%% D:%dcm %dæœ?%dæ—?%dæ—?%dåˆ? \r\n",
+Hardware\W25Q64.c(232): warning:  #870-D: invalid multibyte character sequence
+          printf("#%d T:%d.%dC H:%d.%d%% D:%dcm %dæœ?%dæ—?%dæ—?%dåˆ? \r\n",
+Hardware\W25Q64.c(232): warning:  #870-D: invalid multibyte character sequence
+          printf("#%d T:%d.%dC H:%d.%d%% D:%dcm %dæœ?%dæ—?%dæ—?%dåˆ? \r\n",
+Hardware\W25Q64.c(232): warning:  #870-D: invalid multibyte character sequence
+          printf("#%d T:%d.%dC H:%d.%d%% D:%dcm %dæœ?%dæ—?%dæ—?%dåˆ? \r\n",
+Hardware\W25Q64.c(232): warning:  #870-D: invalid multibyte character sequence
+          printf("#%d T:%d.%dC H:%d.%d%% D:%dcm %dæœ?%dæ—?%dæ—?%dåˆ? \r\n",
+Hardware\W25Q64.c: 11 warnings, 0 errors
+compiling VS.c...
+Hardware\VS.c(52): warning:  #550-D: variable "low"  was set but never used
+  	uint16_t t, low;                                              //t=è®¡æ—¶å™? low=è®°å½•ä½ç”µå¹³æ—¶é•?
+Hardware\VS.c: 1 warning, 0 errors
+compiling stream_buffer.c...
+compiling queue.c...
+compiling Delay.c...
+compiling DS.c...
+Hardware\DS.c(90): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\DS.c: 1 warning, 0 errors
+compiling Timer.c...
+System\Timer.c(61): warning:  #940-D: missing return statement at end of non-void function "TIM2_IRQHandler" 
+  }
+System\Timer.c: 1 warning, 0 errors
+compiling tasks.c...
+compiling ESP8266.c...
+Hardware\ESP8266.c(81): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\ESP8266.c: 1 warning, 0 errors
+compiling timers.c...
+compiling heap_4.c...
+compiling port.c...
+linking...
+Program Size: Code=20900 RO-data=1852 RW-data=180 ZI-data=11516  
+".\Objects\project.axf" - 0 Error(s), 39 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/keil5/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
